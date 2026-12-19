@@ -1,0 +1,14 @@
+OpenSkydive for Windows
+Copyright (c) 2026 OpenSkydive Contributors
+
+Licensed under the Apache License, Version 2.0.
+
+Acknowledgments & Third-Party Inspirations:
+- Desktop shell, audio capture, local STT, and Windows Tauri plumbing derived from
+  BetterWispr for Windows (Apache-2.0, https://github.com/sumitttt4/betterwispr-win).
+- Line-oriented streaming action grammar, dual-lane safety gate, UIA caching, Gemini thinking budgets, and dry-run/drive
+  architecture inspired by Freefall (MIT, https://github.com/walidboulanouar/freefall).
+- Speculative read-only intent prewarming and persistent Codex/ACP session concepts inspired by
+  CloudGlide (https://github.com/zqkra/cloudglide).
+- Deterministic Windows app discovery and everyday local navigation concepts inspired by
+  OpenSky (https://github.com/Abhishek764/opensky).

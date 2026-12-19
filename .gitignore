@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+env/
+venv/
+
+# Build artifacts
+.build/
+build/
+dist/
+rust-app/target/
+*.app
+Nephlim.app/
+NephlimSwift.app/
+
+# Nested upstream clones (tracked by their own remotes; see HANDOFF.md)
+upstream/
+
+# Xcode
+DerivedData/
+*.xcodeproj/
+.xcuserdata/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/
+
+# Local state
+upstream/*/target/
+*.lock
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated
+Thumbs.db
+ehthumbs.db

@@ -1,0 +1,1 @@
+Nephlim is a cross-platform Rust desktop assistant for supervised computer use. The current Mac bundle supports local dictation and spoken replies. Let users interrupt work, preview each screenshot and approve individual actions. Use free OpenRouter models with the existing OpenCode credential. Keep audio local by default.

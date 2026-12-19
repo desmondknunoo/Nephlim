@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+if [ "${1:-}" = ask ]; then
+  shift
+  exec "$HOME/.local/share/uv/tools/localdive/bin/python" "$(dirname "$0")/assistant.py" "$@"
+fi
+case "$*" in
+  doctor|'doctor --voice'|setup) ;;
+  *) echo 'Usage: ./nephlim ask [prompt] | doctor [--voice] | setup' >&2; exit 2 ;;
+esac
+if command -v localdive >/dev/null; then
+  exec localdive "$@"
+fi
+exec "$HOME/.local/bin/localdive" "$@"

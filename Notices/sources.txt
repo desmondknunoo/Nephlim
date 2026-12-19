@@ -1,0 +1,5 @@
+DeskDive https://github.com/lymvista/DeskDive.git bea062db9e93bc136875e3a00cb411fd57bcabb8
+freefall https://github.com/walidboulanouar/freefall.git 8fc22dd0255aebf05d1aa777dd2920ebdcdd472a
+icode-dive https://github.com/icodehq/icode-dive.git c433642ed14f3b450211bd826e065bdf75f4762e
+openskydive https://github.com/sumitttt4/openskydive.git e98c34f35ac12a501ee2acc92408036cb7487177
+Local Dive 0.1.0 Apache-2.0. See README for modifications.
