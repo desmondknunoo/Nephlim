@@ -1,6 +1,6 @@
 # Nephlim handoff
 
-The active app is rust-app/src/main.rs. The bundled app launches itself with --planner for one cancellable JSON request. planner.rs implements OpenRouter catalog checks, prompt filtering adapted from OpenSkydive and strict single-action parsing. The local Phosphor font is distributed under Notices/Phosphor-LICENSE. See README for build and controls. HANDOFF-legacy.md describes the superseded SwiftUI prototype.
+The active app is rust-app/src/main.rs. The bundled app launches itself with --planner for one cancellable JSON request. planner.rs implements OpenRouter catalog checks, prompt filtering adapted from OpenSkydive and strict single-action parsing. The local Phosphor font is distributed under Notices/Phosphor-LICENSE. See README for build and controls.
 
 ## Verification and remaining work
 

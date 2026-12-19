@@ -18,4 +18,4 @@ OpenRouter credentials come from OpenCode's auth.json under XDG_DATA_HOME or ~/.
 
 Run `cargo test --manifest-path rust-app/Cargo.toml` for offline tests. The optional `Nephlim.app/Contents/MacOS/Nephlim --worker-smoke-test` sends “Reply only OK” and requires a matching response ID, allowlisted model and exact trimmed reply.
 
-See [handoff](HANDOFF.md), [source revisions](Notices/sources.txt) and [legacy integration notes](README-legacy.md).
+See [handoff](HANDOFF.md) and [source revisions](Notices/sources.txt).
